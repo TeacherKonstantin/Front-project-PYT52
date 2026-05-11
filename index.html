@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+
+            <header class="filter-section">
+                <h2>Параметры поиска</h2>
+            </header>
+            <!-- <div class="filters-container"> -->
+                
+                <div class="filter-group slider-group">
+
+                    <div class="price-display">
+                        <label>Цена от <span id="price-min">0</span> до <span id="price-max">500</span> тыс. руб.</label>
+                    </div>
+
+                    <div class="double-slider-container">
+                        <div class="slider-track"></div>
+                        <input type="range" id="min-price" value="0" min="0" max="300">
+                        <input type="range" id="max-price" value="500" min="1" max="300">
+                    </div>
+                
+                </div>
+
+                <div class="filter-group">
+                    <label for="rooms-select">Вид недвижимости:</label>
+                    <select name="rooms-select" id="rooms-select">
+                        <option value="room">Комната</option>
+                        <option value="1">1-ая квартира</option>
+                        <option value="2">2-ая квартира</option>
+                        <option value="3">3-ая квартира</option>
+                    </select>
+                </div>
+
+                <div class="filter-group check-boxs">
+                    <label for=""><input type="checkbox" id="residential"> Жилое </label> 
+                    <label for=""> <input type="checkbox" id="commercial"> Нежилое </label> 
+                </div>
+
+              <button class="apply-filter" id="apply-filter">Применить фильтр</button>
+            <!-- </div> -->
+        </aside>
+   
+    <main class="content-area">
+        <h2>Доступные объекты:</h2>
+        <div class="property-grid" id="property-container">
+     
+        </div>
+    </main>
+
+</div>
+    <footer>
+        <ul class="footer-ul">
+            <li>Адрес:</li>
+            <li>Телефон:</li>
+            <li>Соц-сети:</li>
+            <li>Номер лицензии:</li>
+        </ul>
+    </footer>
+</body>
+</html>
+
