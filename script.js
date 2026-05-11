@@ -13,6 +13,16 @@ const applyBtn = document.getElementById('apply-filter');
 const leftCheck = document.getElementById('residential');
 const rightCheck = document.getElementById('commercial');
 
+//работа с компонентами модального окна
+const modalOverlay = document.getElementById('modal-overlay');
+const close_btn = document.getElementById('modal-close');
+const modalImg = document.getElementById('modal-img');
+const modalTitle = document.getElementById('modal-title');
+const modalPrice = document.getElementById('modal-price');
+const modalType = document.getElementById('modal-type'); 
+const modalDesc = document.getElementById('modal-desc');
+const fav_btn = document.getElementById('modal-btn');
+
 // console.log(container, minInput, maxInput, applyBtn);
 applyBtn.addEventListener('click', start);
 
@@ -62,7 +72,7 @@ function renderProperties(properties)
             <div class="card-type"> <strong>${item.isRes ? 'Жилое' : 'Коммерческое'}</strong> </div>
             <div class="card-desc">${item.desc}</div>
             <div class="card-actions">
-                <a href="#" class="btn-more">Подробнее</a>
+                <button class="btn-more data-id="${item.id}">Подробнее</button>
                 <button class="btn-fav">♡</button>
             </div>
     </div>
